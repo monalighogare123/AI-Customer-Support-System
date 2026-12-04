@@ -1,0 +1,815 @@
+
+/* =========================================
+   TICKET DETAILS PAGE
+   MOBILE FIRST DESIGN
+========================================= */
+
+.ticket-details-content {
+  width: 100%;
+  padding: 16px;
+  color: #1e293b;
+}
+
+/* =========================================
+   BACK BUTTON
+========================================= */
+
+.ticket-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  border: none;
+  background: transparent;
+  color: #2563eb;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 20px;
+  padding: 8px 0;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.ticket-back-button:hover {
+  color: #1d4ed8;
+}
+
+/* =========================================
+   COMMON CARD STYLES
+========================================= */
+
+.ticket-info-card,
+.ticket-management-card,
+.ticket-history-card,
+.ticket-conversation-card {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 18px;
+  margin-bottom: 18px;
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.03);
+}
+
+/* =========================================
+   TICKET INFORMATION
+========================================= */
+
+.ticket-details-heading {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 14px;
+  margin-bottom: 20px;
+}
+
+.ticket-id {
+  display: inline-block;
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.ticket-details-heading h1 {
+  color: #0f172a;
+  font-size: 21px;
+  font-weight: 700;
+  line-height: 1.4;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ticket-description {
+  color: #475569;
+  font-size: 14px;
+  line-height: 1.8;
+  margin-bottom: 22px;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TICKET STATUS BADGE
+========================================= */
+
+.status-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  white-space: nowrap;
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.status-badge.open {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.status-badge.in-progress {
+  background: #fef3c7;
+  color: #b45309;
+}
+
+.status-badge.resolved {
+  background: #dcfce7;
+  color: #15803d;
+}
+
+.status-badge.closed {
+  background: #e2e8f0;
+  color: #475569;
+}
+
+/* =========================================
+   TICKET INFORMATION GRID
+========================================= */
+
+.ticket-info-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.ticket-info-grid div {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.ticket-info-grid span {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 500;
+}
+
+.ticket-info-grid strong {
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+/* =========================================
+   TICKET MANAGEMENT SECTION
+========================================= */
+
+.ticket-management-card h2 {
+  color: #0f172a;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.ticket-management-fields {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 18px;
+}
+
+.management-field {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.management-field label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.management-field select {
+  width: 100%;
+  min-height: 44px;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 14px;
+  outline: none;
+  cursor: pointer;
+  transition: border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.management-field select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Update Ticket Button */
+
+.update-ticket-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 44px;
+  margin-top: 20px;
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.update-ticket-button:hover {
+  background: #1d4ed8;
+}
+
+.update-ticket-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   TICKET HISTORY / ACTIVITY TIMELINE
+========================================= */
+
+.history-heading {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 25px;
+}
+
+.history-heading h2 {
+  color: #0f172a;
+  font-size: 19px;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.history-heading p {
+  color: #64748b;
+  font-size: 13px;
+  margin: 0;
+  line-height: 1.6;
+}
+
+.history-heading > span {
+  color: #2563eb;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+/* Timeline */
+
+.history-timeline {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.history-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 13px;
+}
+
+/* Activity Icon */
+
+.history-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: #eff6ff;
+  color: #2563eb;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+/* Activity Content */
+
+.history-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.history-item-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 7px;
+}
+
+.history-item-header strong {
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.history-item-header span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.history-user {
+  color: #64748b;
+  font-size: 12px;
+  margin-bottom: 10px;
+}
+
+/* Old and New Values */
+
+.history-change {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.history-old-value,
+.history-new-value {
+  display: inline-block;
+  padding: 5px 10px;
+  border-radius: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.history-old-value {
+  background: #f1f5f9;
+  color: #475569;
+}
+
+.history-new-value {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.history-arrow {
+  color: #94a3b8;
+  font-size: 15px;
+}
+
+/* Empty History State */
+
+.no-history {
+  padding: 25px 15px;
+  background: #f8fafc;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.no-history p {
+  color: #64748b;
+  font-size: 14px;
+  margin: 0;
+}
+
+/* =========================================
+   CONVERSATION SECTION
+========================================= */
+
+.conversation-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.conversation-heading h2 {
+  color: #0f172a;
+  font-size: 19px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.conversation-heading span {
+  color: #64748b;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+/* =========================================
+   CONVERSATION MESSAGES
+========================================= */
+
+.conversation-messages {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-bottom: 25px;
+}
+
+.reply-message {
+  width: 100%;
+  padding: 15px;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+}
+
+.reply-message-header {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.reply-message-header strong {
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.reply-message-header span {
+  color: #64748b;
+  font-size: 12px;
+}
+
+.reply-message p {
+  color: #334155;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.no-replies {
+  padding: 18px;
+  background: #f8fafc;
+  border-radius: 8px;
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* =========================================
+   REPLY FORM
+========================================= */
+
+.reply-form {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 20px;
+}
+
+.reply-form label {
+  display: block;
+  color: #1e293b;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.reply-form textarea {
+  display: block;
+  width: 100%;
+  min-height: 110px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #1e293b;
+  font-family: inherit;
+  font-size: 14px;
+  line-height: 1.6;
+  resize: vertical;
+  outline: none;
+  transition: border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.reply-form textarea::placeholder {
+  color: #94a3b8;
+}
+
+.reply-form textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.1);
+}
+
+/* Reply Error */
+
+.reply-error {
+  color: #dc2626;
+  font-size: 13px;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+/* Send Reply Button */
+
+.send-reply-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  width: 100%;
+  min-height: 44px;
+  padding: 11px 18px;
+  margin-top: 14px;
+  border: none;
+  border-radius: 8px;
+  background: #2563eb;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.send-reply-button:hover {
+  background: #1d4ed8;
+}
+
+.send-reply-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* =========================================
+   TABLET RESPONSIVE DESIGN
+   MIN-WIDTH: 767PX
+========================================= */
+
+@media screen and (min-width: 767px) {
+
+  .ticket-details-content {
+    padding: 24px;
+  }
+
+  .ticket-info-card,
+  .ticket-management-card,
+  .ticket-history-card,
+  .ticket-conversation-card {
+    padding: 24px;
+    margin-bottom: 22px;
+  }
+
+  /* Ticket Information */
+
+  .ticket-details-heading {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 20px;
+  }
+
+  .ticket-details-heading h1 {
+    font-size: 24px;
+  }
+
+  .ticket-info-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+  }
+
+  /* Ticket Management */
+
+  .ticket-management-fields {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .update-ticket-button {
+    width: auto;
+    min-width: 160px;
+  }
+
+  /* Ticket History */
+
+  .history-heading {
+    flex-direction: row;
+    align-items: flex-start;
+    justify-content: space-between;
+  }
+
+  .history-item-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  /* Conversation */
+
+  .reply-message-header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+    gap: 15px;
+  }
+
+  .send-reply-button {
+    width: auto;
+    min-width: 150px;
+  }
+}
+
+/* =========================================
+   DESKTOP RESPONSIVE DESIGN
+   MIN-WIDTH: 992PX
+========================================= */
+
+@media screen and (min-width: 992px) {
+
+  .ticket-details-content {
+    padding: 30px;
+  }
+
+  .ticket-back-button {
+    margin-bottom: 24px;
+    font-size: 15px;
+  }
+
+  .ticket-info-card,
+  .ticket-management-card,
+  .ticket-history-card,
+  .ticket-conversation-card {
+    padding: 28px;
+    margin-bottom: 24px;
+    border-radius: 14px;
+  }
+
+  .ticket-details-heading h1 {
+    font-size: 27px;
+  }
+
+  .ticket-description {
+    font-size: 15px;
+    max-width: 900px;
+  }
+
+  .ticket-info-grid {
+    gap: 30px;
+  }
+
+  .ticket-management-card h2,
+  .conversation-heading h2,
+  .history-heading h2 {
+    font-size: 21px;
+  }
+
+  .ticket-management-fields {
+    gap: 25px;
+    max-width: 750px;
+  }
+
+  /* Ticket History */
+
+  .history-timeline {
+    gap: 28px;
+  }
+
+  .history-item {
+    gap: 16px;
+  }
+
+  .history-icon {
+    width: 40px;
+    height: 40px;
+  }
+
+  /* Conversation */
+
+  .reply-message {
+    padding: 18px;
+  }
+
+  .reply-form textarea {
+    min-height: 125px;
+  }
+}
+
+
+
+/* =========================================
+   AI SUGGESTED REPLY BUTTON
+========================================= */
+
+.generate-ai-reply-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: fit-content;
+  min-height: 42px;
+  margin: 0 0 14px;
+  padding: 10px 16px;
+  border: 1px solid #14b8a6;
+  border-radius: 8px;
+  background-color: #0f766e;
+  color: #ffffff;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease,
+    opacity 0.2s ease;
+}
+
+.generate-ai-reply-button:hover:not(:disabled) {
+  background-color: #115e59;
+}
+
+.generate-ai-reply-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* AI Error Message */
+
+.reply-error {
+  color: #dc2626;
+  font-size: 13px;
+  line-height: 1.5;
+  margin-top: 8px;
+  margin-bottom: 0;
+}
+
+.assignment-section {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assignment-section label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.assignment-section select {
+  max-width: 400px;
+  min-height: 42px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.assignment-success {
+  color: #059669;
+  font-size: 13px;
+  margin: 0;
+}
+
+.assignment-section {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.assignment-section label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.assignment-section select {
+  max-width: 400px;
+  min-height: 42px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  padding: 8px 12px;
+}
+
+.assignment-success {
+  color: #059669;
+  font-size: 13px;
+  margin: 0;
+}
+
+.assign-ticket-button {
+  width: fit-content;
+  padding: 10px 18px;
+  background-color: #0f172a;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.assign-ticket-button:hover {
+  background-color: #14b8a6;
+}
+
+.assign-ticket-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+

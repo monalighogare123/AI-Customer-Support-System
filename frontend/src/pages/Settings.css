@@ -1,0 +1,81 @@
+
+.settings-content {
+  width: 100%;
+  max-width: 1500px;
+  margin: 0 auto;
+  padding: 28px 15px;
+}
+
+.settings-heading {
+  margin-bottom: 25px;
+}
+
+.settings-heading h1 {
+  margin: 0;
+  color: #172b4d;
+  font-size: 25px;
+  font-weight: 700;
+}
+
+.settings-heading p {
+  margin-top: 7px;
+  color: #94a3b8;
+  font-size: 13px;
+}
+
+.settings-card {
+  padding: 22px;
+  background: #ffffff;
+  border: 1px solid #e9edf2;
+  border-radius: 10px;
+}
+
+.settings-card h2 {
+  margin-bottom: 22px;
+  color: #172b4d;
+  font-size: 18px;
+  font-weight: 650;
+}
+
+.settings-info {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+
+.settings-info label {
+  color: #94a3b8;
+  font-size: 12px;
+}
+
+.settings-info p {
+  margin: 6px 0 0;
+  color: #334155;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.settings-role {
+  text-transform: capitalize;
+  color: #087e73 !important;
+}
+
+@media (min-width: 767px) {
+  .settings-content {
+    padding: 32px 24px;
+  }
+
+  .settings-info {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (min-width: 992px) {
+  .settings-content {
+    padding: 32px;
+  }
+
+  .settings-info {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
