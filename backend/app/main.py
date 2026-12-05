@@ -37,12 +37,14 @@ app.include_router(ai.router)
 
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173"],
+    allow_origins=[
+        "http://localhost:5173",
+        "hhttps://ai-customer-support-system-mu.vercel.app/",
+    ],
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
-
 @app.exception_handler(Exception)
 async def global_exception_handler(
     request: Request,
